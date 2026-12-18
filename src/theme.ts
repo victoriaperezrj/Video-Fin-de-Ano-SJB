@@ -1,9 +1,10 @@
-// Marca SJB, tomada de www.sjb.com.ar (dic 2026): Open Sans + azul #166DF3 + verde #37CE81.
+// Colores del manual de marca de SJB (los mismos de la v11). Tipografía: Open Sans (web de SJB).
 export const FPS = 30;
 export const C = {
-  blue: '#166DF3',
-  green: '#37CE81',
-  navy: '#0A2A5E',
+  blue: '#126EDE',
+  green: '#41C27B',
+  navy: '#022E68',
+  marine: '#0C3D75',
   ink: '#1C2430',
   gray: '#666666',
   light: '#999A9A',

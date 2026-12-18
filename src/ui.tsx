@@ -4,6 +4,13 @@ import {C, FONT} from './theme';
 
 export const EASE = Easing.bezier(0.22, 1, 0.36, 1);
 
+// Tiempo en "unidades de 30 fps": las animaciones duran lo mismo a 30 o 60 fps.
+export const useF = () => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  return (f * 30) / fps;
+};
+
 export const p = (frame: number, start: number, dur: number) =>
   interpolate(frame, [start, start + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: EASE});
 
@@ -38,9 +45,10 @@ export const Scene: React.FC<{bg: string; children: React.ReactNode; fadeIn?: nu
   fadeIn = 10,
   fadeOut = 10,
 }) => {
-  const f = useCurrentFrame();
-  const {durationInFrames} = useVideoConfig();
-  const o = Math.min(p(f, 0, fadeIn), 1 - p(f, durationInFrames - fadeOut, fadeOut));
+  const f = useF();
+  const {durationInFrames, fps} = useVideoConfig();
+  const dur = (durationInFrames * 30) / fps;
+  const o = Math.min(fadeIn > 0 ? p(f, 0, fadeIn) : 1, fadeOut > 0 ? 1 - p(f, dur - fadeOut, fadeOut) : 1);
   return (
     <AbsoluteFill style={{background: bg, fontFamily: FONT, opacity: o, fontFeatureSettings: '"tnum" 1, "lnum" 1'}}>
       {children}
@@ -56,13 +64,13 @@ export const Rise: React.FC<{at: number; dur?: number; dist?: number; style?: Re
   style,
   children,
 }) => {
-  const f = useCurrentFrame();
+  const f = useF();
   const t = p(f, at, dur);
   return <div style={{opacity: t, transform: `translateY(${(1 - t) * dist}px)`, ...style}}>{children}</div>;
 };
 
 export const Kicker: React.FC<{at: number; color: string; children: React.ReactNode}> = ({at, color, children}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   const w = p(f, at, 20);
   return (
     <div style={{display: 'flex', alignItems: 'center', gap: 18}}>

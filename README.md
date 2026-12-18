@@ -1,14 +1,15 @@
 # Video Fin de Año SJB 2026
 
-Video vertical (1080×1920, 30 fps, 56 s) de fin de año para SJB Finanzas Expertas, sede San Luis. Hecho con Remotion.
+Video vertical (1080×1920, 60 fps, 54 s) de fin de año para SJB Finanzas Expertas, sede San Luis.
 
-- Último render: `renders/sjb-fin-de-ano-2026-v12.mp4`
-- Textos y cifras: `src/data.ts`
-- Marca (Open Sans, #166DF3, #37CE81): `src/theme.ts`
-- Música original generada por código: `python3 scripts/music.py`
+## Versión vigente: v13 → `renders/SJB-Fiestas-2026-v13.mp4`
+Es la v11 (intro, números, arbolito con el equipo, carta y música originales), con los dos gráficos rehechos en Remotion:
+- Riesgo país 2026, con las frases de la v11 sobre el gráfico.
+- S&P 500 2026, con los datos verificados al 17/12 (+5,1% en el año, récord 7.819 el 6/10).
 
-```bash
-npm install
-npm run studio   # vista previa
-npm run render   # exporta out/sjb-fin-de-ano-2026.mp4
-```
+Para reconstruirla: `npm install && scripts/build-hybrid.sh renders/SJB-Fiestas-2026-v11.mp4 v14`
+
+## Archivos
+- Datos y textos: `src/data.ts`
+- Colores del manual de marca (#022E68, #0C3D75, #126EDE, #41C27B) y tipografía (Open Sans): `src/theme.ts`
+- v12 (versión rehecha desde cero, descartada como base): composición `SJB2026`, `renders/sjb-fin-de-ano-2026-v12.mp4`

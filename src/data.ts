@@ -1,19 +1,24 @@
 // Datos editables. Fuentes al pie de cada escena.
-// S&P 500: cierres de fin de mes 2026 (historyofmarket.com / macrotrends.net).
+// S&P 500: cierre 2025, cierres de fin de mes 2026 y último dato (17/12).
+// Fuentes: historyofmarket.com, macrotrends.net, portfolio-terminal.com (consultadas el 18/12/2026).
 export const SP500 = [
-  {m: 'Ene', v: 6939.03},
-  {m: 'Feb', v: 6878.88},
-  {m: 'Mar', v: 6528.52},
-  {m: 'Abr', v: 7209.01},
-  {m: 'May', v: 7580.06},
-  {m: 'Jun', v: 7499.36},
-  {m: 'Jul', v: 7489.72},
-  {m: 'Ago', v: 7686.14},
-  {m: 'Sep', v: 7651.54},
-  {m: 'Oct', v: 7580.07},
-  {m: 'Nov', v: 7344.73},
+  {m: "'25", v: 6845.5},
+  {m: 'E', v: 6939.03},
+  {m: 'F', v: 6878.88},
+  {m: 'M', v: 6528.52},
+  {m: 'A', v: 7209.01},
+  {m: 'M', v: 7580.06},
+  {m: 'J', v: 7499.36},
+  {m: 'J', v: 7489.72},
+  {m: 'A', v: 7686.14},
+  {m: 'S', v: 7651.54},
+  {m: 'O', v: 7580.07},
+  {m: 'N', v: 7344.73},
+  {m: '17D', v: 7196.6},
 ];
-export const SP500_DRAWDOWN = '−11,8%';
+export const SP500_MIN = 3; // marzo
+export const SP500_RECORD = {v: 7818.93, date: '6 de octubre'};
+export const SP500_YTD = '+5,1%';
 
 // Riesgo país (pb). Hitos reportados por Rava/Perfil, iProfesional, Chequeado, Infobae.
 // x = día del año (0..365)
