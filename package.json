@@ -7,6 +7,7 @@
     "render": "remotion render SJB2026 out/sjb-fin-de-ano-2026.mp4"
   },
   "dependencies": {
+    "@fontsource/caveat": "^5.3.1",
     "@fontsource/open-sans": "^5.3.1",
     "@remotion/cli": "^4.0.550",
     "@types/react": "^19.3.4",

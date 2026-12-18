@@ -2,7 +2,15 @@
 
 Video vertical (1080×1920, 60 fps, 54 s) de fin de año para SJB Finanzas Expertas, sede San Luis.
 
-## Versión vigente: v13 → `renders/SJB-Fiestas-2026-v13.mp4`
+## Versión vigente: v14 → `renders/SJB-Fiestas-2026-v14.mp4`
+Reconstruida entera en Remotion (composición `SJBFiestasV14`, 60 fps, 68 s):
+paleta crema + marino + verde (menos azul, sin amarillo), placas de datos en lugar de gráficos,
+carta de agradecimiento, arbolito al final con los nombres (sin fotos) y saludo de 2027.
+Música original a 124 BPM: `python3 scripts/music_v14.py` (requiere numpy y scipy).
+Textos y datos: `src/v14/content.ts`. Render:
+`npx remotion render SJBFiestasV14 out/raw-v14.mp4 --codec=h264 --crf=16` y después ffmpeg (crf 22, aac 192k, faststart).
+
+## Versión anterior: v13 → `renders/SJB-Fiestas-2026-v13.mp4`
 Es la v11 (intro, números, arbolito con el equipo, carta y música originales), con los dos gráficos rehechos en Remotion:
 - Riesgo país 2026, con las frases de la v11 sobre el gráfico.
 - S&P 500 2026, con los datos verificados al 17/12 (+5,1% en el año, récord 7.819 el 6/10).
