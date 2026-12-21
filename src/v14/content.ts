@@ -23,7 +23,7 @@ export const NOSOTROS = {
     {label: 'Cuentas comitentes', sub: 'cada una, una historia de confianza', value: 600, pre: '+'},
     {label: 'PyMEs acompañadas', sub: 'con Echeqs, Pagarés Bursátiles y ONs', value: 40, pre: '+'},
     {label: 'Años de trayectoria', sub: 'en el mercado de capitales', value: 20, pre: '+'},
-    {label: 'Sedes', sub: 'San Juan y San Luis', value: 2},
+    {label: 'Sedes en la provincia', sub: 'San Luis y Villa Mercedes', value: 2},
   ],
   note: 'Datos internos de SJB Finanzas Expertas, diciembre de 2026.',
 };

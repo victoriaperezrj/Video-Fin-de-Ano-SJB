@@ -1,6 +1,13 @@
 # Video Fin de Año SJB 2026
 
-## v17 (actual) — `SJBFiestasV17`
+## v18 (actual) — `SJBFiestasV18`
+- Fondos más luminosos, luz y viñeta, luces desenfocadas, fuegos artificiales, estrellas fugaces, copos con forma, regalos con moño.
+- Tipografía: Montserrat (títulos) + Dancing Script (manuscrita).
+- Sedes: San Luis y Villa Mercedes.
+- Música `scripts/music_v18.py`: menos épica, más campanas, cascabeles y pizzicato.
+- Encode final: crf 19, contraste +6 %, saturación +10 %, nitidez suave.
+
+## v17 — `SJBFiestasV17`
 - Colores medidos del Instagram de SJB: azul profundo con degradé a verde azulado, tipografía blanca, píldoras verdes, tarjetas blancas.
 - Intro limpia al estilo v11 (palabras centradas, cortes de color), con nieve y luces.
 - Navidad en todas las escenas: guirnalda de luces, bolas colgantes, acebo, nieve, estrellas.
