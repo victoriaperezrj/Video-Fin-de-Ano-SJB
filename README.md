@@ -2,7 +2,13 @@
 
 Video vertical (1080×1920, 60 fps, 54 s) de fin de año para SJB Finanzas Expertas, sede San Luis.
 
-## Versión vigente: v14 → `renders/SJB-Fiestas-2026-v14.mp4`
+## Versión vigente: v15 → `renders/SJB-Fiestas-2026-v15.mp4`
+Composición `SJBFiestasV15` (60 fps, 66 s): base blanca con azul y verde SJB, cortinas de color entre escenas,
+golpes de zoom, sacudidas y pulso al ritmo, confeti y nieve. El arbolito lleva adornos y luces, y las 8 fotos del equipo
+cuelgan todas iguales en una guirnalda abajo (`public/team/`).
+Música original con instrumentos sampleados: `python3 scripts/music_v15.py` (FluidSynth + FluidR3_GM, licencia MIT).
+
+## Versión anterior: v14 → `renders/SJB-Fiestas-2026-v14.mp4`
 Reconstruida entera en Remotion (composición `SJBFiestasV14`, 60 fps, 68 s):
 paleta crema + marino + verde (menos azul, sin amarillo), placas de datos en lugar de gráficos,
 carta de agradecimiento, arbolito al final con los nombres (sin fotos) y saludo de 2027.
