@@ -1,5 +1,13 @@
 # Video Fin de Año SJB 2026
 
+## v17 (actual) — `SJBFiestasV17`
+- Colores medidos del Instagram de SJB: azul profundo con degradé a verde azulado, tipografía blanca, píldoras verdes, tarjetas blancas.
+- Intro limpia al estilo v11 (palabras centradas, cortes de color), con nieve y luces.
+- Navidad en todas las escenas: guirnalda de luces, bolas colgantes, acebo, nieve, estrellas.
+- Música: `scripts/music_v17.py`, arreglo orquestal propio de villancicos de dominio público
+  (God Rest Ye Merry Gentlemen, Jingle Bells, Adeste Fideles, Joy to the World).
+- Render: `renders/SJB-Fiestas-2026-v17.mp4`.
+
 Video vertical (1080×1920, 60 fps, 54 s) de fin de año para SJB Finanzas Expertas, sede San Luis.
 
 ## Versión vigente: v15 → `renders/SJB-Fiestas-2026-v15.mp4`
