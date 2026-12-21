@@ -5,7 +5,7 @@
 - Tipografía: Montserrat (títulos) + Dancing Script (manuscrita).
 - Sedes: San Luis y Villa Mercedes.
 - Música `scripts/music_v18.py`: menos épica, más campanas, cascabeles y pizzicato.
-- Encode final: crf 19, contraste +6 %, saturación +10 %, nitidez suave.
+- Encode final: dos pasadas a 3,15 Mbps (27,7 MB, por debajo de 30 MB), contraste +6 %, saturación +10 %, nitidez suave.
 
 ## v17 — `SJBFiestasV17`
 - Colores medidos del Instagram de SJB: azul profundo con degradé a verde azulado, tipografía blanca, píldoras verdes, tarjetas blancas.
