@@ -1,6 +1,10 @@
 # Video Fin de Año SJB 2026
 
-## v18 (actual) — `SJBFiestasV18`
+## v19 (actual) — `SJBFiestasV19`
+- 35 s exactos: 21 compases a 144 BPM. Frases en dos pantallas, placas con menos texto, sin nieve.
+- Música `scripts/music_v19.py`. Render: `renders/SJB-Fiestas-2026-v19.mp4`.
+
+## v18 — `SJBFiestasV18`
 - Fondos más luminosos, luz y viñeta, luces desenfocadas, fuegos artificiales, estrellas fugaces, copos con forma, regalos con moño.
 - Tipografía: Montserrat (títulos) + Dancing Script (manuscrita).
 - Sedes: San Luis y Villa Mercedes.
