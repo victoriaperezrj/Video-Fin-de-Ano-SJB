@@ -7,9 +7,9 @@ export const MERCADO = {
   rows: [
     {label: 'S&P 500 en el año', sub: 'al 17 de diciembre', value: 5.1, dec: 1, pre: '+', suf: '%', good: true},
     {label: 'Riesgo país, mínimo', sub: 'julio: el más bajo en 8 años', value: 402, suf: ' pb', good: true},
-    {label: 'Riesgo país', sub: 'al 17 de diciembre', value: 816, suf: ' pb'},
+    {label: 'Riesgo país', sub: 'al 24 de diciembre', value: 794, suf: ' pb'},
   ],
-  note: 'Fuentes: historyofmarket.com, macrotrends.net, Rava e Infobae, consultadas el 18/12/2026. Rendimientos pasados no garantizan rendimientos futuros.',
+  note: 'Fuentes: historyofmarket.com, macrotrends.net, Rava e Infobae, consultadas entre el 18 y el 24/12/2026. Rendimientos pasados no garantizan rendimientos futuros.',
 };
 
 export const NOSOTROS = {

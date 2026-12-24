@@ -2,7 +2,7 @@
 
 ## v19 (actual) — `SJBFiestasV19`
 - 35 s exactos: 21 compases a 144 BPM. Frases en dos pantallas, placas con menos texto, sin nieve.
-- Música `scripts/music_v19.py`. Render: `renders/SJB-Fiestas-2026-v19.mp4`.
+- Música `scripts/music_v19.py`. Render: `renders/SJB-Fiestas-2026-v20.mp4` (v20 = v19 con riesgo país 794 pb al 24/12).
 
 ## v18 — `SJBFiestasV18`
 - Fondos más luminosos, luz y viñeta, luces desenfocadas, fuegos artificiales, estrellas fugaces, copos con forma, regalos con moño.
